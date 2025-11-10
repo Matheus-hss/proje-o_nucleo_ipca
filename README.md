@@ -1,0 +1,1 @@
+Nesse script fazemos um exercicio de projeção do nucleo do IPCA e modelamos qual o impacto das eleições presidenciais na inflação utilizando intervalos dinamicos ajustados por dummies eleitorais em um modelo ARIMA-GARCH
